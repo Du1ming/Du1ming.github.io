@@ -1,0 +1,179 @@
+cv:
+  name: Yiming Du
+  label: Ph.D. Student at Fudan University
+  email: iiamadoga@163.com
+  location: Shanghai, China
+  image: ""
+  summary: Researcher in AI for EDA with interests in LLM-assisted chip design automation, digital back-end physical design, macro placement, timing closure, analog design intelligence, and automated circuit design flows.
+
+  social_networks:
+    - network: GitHub
+      username: Du1ming
+
+  sections:
+    Education:
+      - institution: Fudan University
+        institution_url: https://www.fudan.edu.cn/
+        location: Shanghai, China
+        area: Fudan Institute of Systems for Advanced Computing (FiSAC)
+        studyType: Ph.D. Student
+        start_date: 2026
+        end_date: Present
+        highlights:
+          - "Research topic: Agent systems for physical design."
+          - "Advised by [Prof. Tao Xie](https://taoxiease.github.io/) and [Asst. Prof. Chen Bai](https://baichen318.github.io/#about)."
+
+      - institution: Peking University
+        institution_url: https://www.pku.edu.cn/
+        location: Beijing, China
+        area: School of Integrated Circuits
+        area_url: https://ic.pku.edu.cn/index.htm
+        studyType: Joint Master's Student
+        start_date: 2024
+        end_date: 2026
+        highlights:
+          - "Research focused on AI for Electronic Design Automation (EDA), including LLM-assisted macro placement optimization and intelligent automation for analog circuit design."
+          - "Advised by [Asst. Researcher Ling Liang](https://ic.pku.edu.cn/szdw/zzjs/jcwndzx1/ll/index.htm) and co-advised by [Prof. Yimao Cai](https://ic.pku.edu.cn/szdw/zzjs/C1/cym/index.htm)."
+
+      - institution: Anhui University
+        institution_url: https://www.ahu.edu.cn/main.htm
+        location: Hefei, China
+        area: Integrated Circuit Engineering
+        studyType: M.Eng.
+        start_date: 2023
+        end_date: 2026
+        highlights:
+          - Received the M.Eng. degree in Integrated Circuit Engineering in 2026.
+
+      - institution: Anhui Polytechnic University
+        location: Wuhu, China
+        area: Electrical Engineering
+        studyType: B.Eng.
+        start_date: 2018
+        end_date: 2022
+
+    Experience:
+      - company: Peking University
+        position: Joint Master's Student, School of Integrated Circuits
+        location: Beijing, China
+        start_date: 2024-03-01
+        end_date: 2026-06-01
+        summary: Artificial Intelligence for Electronic Design Automation.
+        highlights:
+          - Researched LLM-driven digital physical design optimization, especially macro placement.
+          - Worked on intelligent automation methods for analog circuit design.
+
+      - company: Beijing Lunlun Research Institute (PKU Science Park)
+        position: Research Intern, AI for Science Institute
+        location: Beijing, China
+        start_date: 2024-06-01
+        end_date: 2024-12-01
+        summary: Multimodal knowledge acquisition and semantic generation for scientific research.
+        highlights:
+          - Built systems for multimodal document understanding, knowledge extraction, domain-specific LLM fine-tuning, and intelligent research assistants.
+          - Integrated LangChain task-chain design with Claude 3.5 multi-turn interaction for PDF/image parsing, summary generation, and dynamic Markdown/HTML presentation.
+
+      - company: Anhui University
+        position: Master's Student, School of Integrated Circuits
+        location: Hefei, China
+        start_date: 2023-09-01
+        end_date: 2024-03-01
+        summary: Integrated Circuit Design Engineering.
+        highlights:
+          - Worked on AI-assisted EDA methodologies and circuit optimization techniques.
+
+    Publications:
+      - title: "CHIP-MAP: A Collaborative Optimization Framework for Macro Placement Using Large Language Models"
+        authors:
+          - Yiming Du
+          - RenYe Yan
+          - Yunfan Yang
+          - Frank Qu
+          - Jiajun Tan
+          - Zhiyu Zheng
+          - Yiming Gan
+          - Ling Liang
+          - Zongwei Wang
+          - Yimao Cai
+        publisher: DATE 2026
+        releaseDate: 2026-01-01
+        url: https://ieeexplore.ieee.org/document/11539734
+        summary: CCF B conference paper.
+
+      - title: "SONIC: Smart Optimization for Neural-Integrated CMP with Timing-Aware Fills"
+        authors:
+          - Jiajun Tan
+          - Qichao Ma
+          - Yiming Du
+          - Yiming Gan
+          - Ling Liang
+          - Yibo Lin
+          - Ming Zhu
+          - Zongwei Wang
+          - Yimao Cai
+        publisher: DATE 2026
+        releaseDate: 2026-01-01
+        url: https://ieeexplore.ieee.org/document/11539303
+        summary: CCF B conference paper.
+
+      - title: "A progressive macro-cell placement optimization method and related device based on large language models"
+        authors:
+          - Ming Zhu
+          - Ling Liang
+          - Yiming Du
+          - et al.
+        publisher: Chinese invention patent, application no. 202510832720.2
+        releaseDate: 2025-01-01
+        summary: Substantive examination.
+
+      - title: "A macro-cell placement evaluation and optimization method based on large language models"
+        authors:
+          - Yimao Cai
+          - Ling Liang
+          - Yiming Du
+          - Zongwei Wang
+          - et al.
+        publisher: Chinese invention patent, application no. 202510751333.6
+        releaseDate: 2025-01-01
+        summary: Substantive examination.
+
+    Skills:
+      - name: Programming
+        level: Advanced
+        icon: fa-solid fa-code
+        keywords: "C/C++, Python, Verilog HDL, Tcl, Perl, SKILL, Shell"
+
+      - name: EDA Tools
+        level: Advanced
+        icon: fa-solid fa-microchip
+        keywords: "Cadence Virtuoso, Innovus, Genus, OpenROAD"
+
+      - name: Scientific Computing
+        level: Advanced
+        icon: fa-solid fa-chart-line
+        keywords: "PyTorch, TensorFlow, NumPy, Pandas, Matplotlib, MATLAB"
+
+    Interests:
+      - name: Research Areas
+        icon: fa-solid fa-tag
+        keywords: "AI for EDA, LLM-assisted chip design automation, macro placement, physical design, timing closure, analog design intelligence, and automated design flows"
+
+    Projects:
+      - name: LLM-Assisted Digital Backend Macro Placement Optimization
+        summary: Multi-agent macro placement framework for digital physical design optimization.
+        highlights:
+          - Designed Analysis, Group, Floorplan, and Verification agents.
+          - Built ModuLink Weight Analyzer and Standard Cell Usability Score modules.
+          - Evaluated the flow on Nangate45, Sky130, and RISC-V benchmarks.
+
+      - name: Analog Front-End Flow Optimization
+        summary: AI-EDA framework for automated analog amplifier design.
+        highlights:
+          - Integrated LLMs and GNNs for specification understanding, topology planning, netlist generation, and closed-loop parameter optimization.
+          - Proposed a metric-conditioned graph neural network for gain, GBW, phase margin, and power prediction.
+
+      - name: Multimodal Research Knowledge System
+        summary: Multimodal knowledge collection and semantic generation system for scientific research scenarios.
+        highlights:
+          - Supported key-structure extraction from PDF text and images, image saliency analysis, paper structure parsing, and summary generation.
+          - Produced dynamic Markdown/HTML research presentations.
