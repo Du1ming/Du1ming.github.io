@@ -83,6 +83,17 @@ cv:
           - Worked on AI-assisted EDA methodologies and circuit optimization techniques.
 
     Publications:
+      - title: "From Tool Invocation to Source-Mechanism Exploration: Protected White-Box DSE for Open-Source EDA"
+        authors:
+          - Zhiyu Zheng
+          - Yiming Du
+          - Ziyi Wang
+          - Zhiang Wang
+        publisher: MLCAD 2026
+        releaseDate: 2026-07-13
+        url: https://arxiv.org/abs/2607.11294
+        summary: Accepted paper. arXiv:2607.11294.
+
       - title: "CHIP-MAP: A Collaborative Optimization Framework for Macro Placement Using Large Language Models"
         authors:
           - Yiming Du
